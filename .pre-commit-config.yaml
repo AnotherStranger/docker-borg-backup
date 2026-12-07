@@ -13,9 +13,6 @@ repos:
       - id: commitizen
         stages:
           - commit-msg
-  - repo: meta
-    hooks:
-      - id: check-useless-excludes
   - repo: https://github.com/hadolint/hadolint
     rev: v2.15.1
     hooks:
@@ -31,7 +28,7 @@ repos:
           - "-i"
           - "CHANGELOG.md"
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 44.199.2
+    rev: 44.222.0
     hooks:
       - id: renovate-config-validator
   - repo: https://github.com/google/yamlfmt.git
