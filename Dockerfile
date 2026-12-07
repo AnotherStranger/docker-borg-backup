@@ -5,7 +5,7 @@
 ARG BORGBACKUP_VERSION="1.4.5"
 
 # renovate: datasource=repology depName=alpine_3_24/openssh-server versioning=loose
-ARG OPENSSH_VERSION="10.3_p1-r1"
+ARG OPENSSH_VERSION="10.3_p1-r2"
 
 # renovate: datasource=repology depName=alpine_3_24/sed versioning=loose
 ARG SED_VERSION="4.9-r2"
@@ -14,10 +14,10 @@ ARG SED_VERSION="4.9-r2"
 ARG BASH_VERSION="5.3.9-r1"
 
 # renovate: datasource=repology depName=alpine_3_24/shadow versioning=loose
-ARG SHADOW_VERSION="4.18.0-r1"
+ARG SHADOW_VERSION="4.20.4-r0"
 
 # renovate: datasource=repology depName=alpine_3_24/openssl versioning=loose
-ARG OPENSSL_VERSION="3.5.9-r0"
+ARG OPENSSL_VERSION="3.5.10-r0"
 
 # renovate: datasource=repology depName=alpine_3_24/pkgconf versioning=loose
 ARG PKG_CONF_VERSION="2.5.1-r0"
@@ -32,7 +32,7 @@ ARG ACL_VERSION="2.3.2-r1"
 ARG XXHASH_VERSION="0.8.3-r1"
 
 # renovate: datasource=repology depName=alpine_3_24/zstd versioning=loose
-ARG ZSTD_VERSION="1.5.7-r2"
+ARG ZSTD_VERSION="1.6.0-r1"
 
 # renovate: datasource=repology depName=alpine_3_24/lz4 versioning=loose
 ARG LZ4_VERSION="1.10.0-r1"
