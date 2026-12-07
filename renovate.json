@@ -16,10 +16,15 @@
 			"matchPackageNames": ["python"],
 			"versioning": "regex:^(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)(?<prerelease>[^.-]+)?(-(?<compatibility>[^0-9.]+)(?<build>[0-9.]+))?$"
 		},
+
 		{
-			"matchFileNames": ["Dockerfile"],
+			"matchFileNames": ["Dockerfile", "**/Dockerfile", "**/Dockerfile.*"],
 			"groupName": "dockerfile dependencies",
-			"semanticCommitType": "refactor"
+			"groupSlug": "dockerfile-dependencies",
+			"semanticCommitType": "refactor",
+			"separateMajorMinor": false,
+			"separateMinorPatch": false,
+			"separateMultipleMajor": false
 		}
 	],
 	"ignorePaths": ["docker-compose.yml"],
