@@ -32,7 +32,7 @@ ARG ACL_VERSION="2.3.2-r1"
 ARG XXHASH_VERSION="0.8.3-r1"
 
 # renovate: datasource=repology depName=alpine_3_24/zstd versioning=loose
-ARG ZSTD_VERSION="1.5.7-r2"
+ARG ZSTD_VERSION="1.6.0-r1"
 
 # renovate: datasource=repology depName=alpine_3_24/lz4 versioning=loose
 ARG LZ4_VERSION="1.10.0-r1"
