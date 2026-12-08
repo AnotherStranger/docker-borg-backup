@@ -14,7 +14,7 @@ repos:
         stages:
           - commit-msg
   - repo: https://github.com/hadolint/hadolint
-    rev: v2.16.0
+    rev: v2.16.1
     hooks:
       - id: hadolint-docker
         args:
