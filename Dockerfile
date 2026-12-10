@@ -43,7 +43,7 @@ ARG LIBFFI_VERSION="3.8.2-r0"
 # renovate: datasource=repology depName=alpine_3_24/linux-headers versioning=loose
 ARG LINUX_HEADERS_VERSION="7.0.0-r1"
 
-FROM python:3.15.2-alpine3.24@sha256:0f9552bb28711333da16915ec146f5e6bb44a7fdac9ced15dc17c2e0206346dd AS base
+FROM python:3.15.3-alpine3.25@sha256:48c53a5a356e3f955049f568808a1497e3d2fed2db1f792b6525218e3bf7d8c7 AS base
 
 ################################################################################
 #                    BUILD BORGBACKUP FROM SOURCE USING PIP                    #
