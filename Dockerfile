@@ -38,7 +38,7 @@ ARG ZSTD_VERSION="1.6.0-r1"
 ARG LZ4_VERSION="1.10.0-r1"
 
 # renovate: datasource=repology depName=alpine_3_24/libffi versioning=loose
-ARG LIBFFI_VERSION="3.8.2-r0"
+ARG LIBFFI_VERSION="3.8.3-r0"
 
 # renovate: datasource=repology depName=alpine_3_24/linux-headers versioning=loose
 ARG LINUX_HEADERS_VERSION="7.0.0-r1"
